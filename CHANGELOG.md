@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.1] - 2026-11-29
+
+- Pin agent-cli-kit v0.9.1. A standalone checkout can locate the shared CLI contract in the pinned module and the workspace rules in a sibling hub.
+
 ## [0.15.0] - 2026-11-23
 
 - Add `auth login --browser` for new SSO users and migration from stored
@@ -537,7 +541,8 @@ workflow.
   release binaries and `make install`. A generated CLI reference (`docs/cli/`)
   and a GitHub Pages landing page.
 
-[Unreleased]: https://github.com/AngelMsger/jenkins-cli/compare/v0.15.0...HEAD
+[Unreleased]: https://github.com/AngelMsger/jenkins-cli/compare/v0.15.1...HEAD
+[0.15.1]: https://github.com/AngelMsger/jenkins-cli/compare/v0.15.0...v0.15.1
 [0.15.0]: https://github.com/AngelMsger/jenkins-cli/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/AngelMsger/jenkins-cli/compare/v0.13.0...v0.14.0
 [0.13.0]: https://github.com/AngelMsger/jenkins-cli/compare/v0.12.1...v0.13.0
