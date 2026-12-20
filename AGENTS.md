@@ -165,6 +165,6 @@ same account (`forgetUnusedCredential`, as in the Atlassian CLIs), and only
 after the config write. `internal/app/config_credentials_test.go` pins that an
 edit which merely respells the URL, or moves a context to another server, keeps
 every credential still in use, and that `delete-context` keeps a secret another
-context resolves. A test that runs the command tree must call `keyring.MockInit()`
+context resolves. A test that runs the command tree must call `credstore.MockInit()`
 and clear `JENKINS_*` first, so it never reaches a developer's keychain or
 environment.

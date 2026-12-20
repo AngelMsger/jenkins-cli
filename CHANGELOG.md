@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.2] - 2026-12-20
+
+### Fixed
+
+- Upgrade `agent-cli-kit` to `v0.10.0` so Linux and Unix sessions without a Freedesktop Secret Service or initialized `login`/`default` collection (such as WSL, containers, CI runners, and headless servers) automatically fall back to the `0600` credentials file on `auth login`, `auth status`, `doctor`, and `auth logout` instead of failing with `CREDENTIAL_SAVE_FAILED` / `CREDENTIAL_STORE_INACCESSIBLE`. Locked existing keychains and sandbox-blocked session buses continue to fail closed.
+
 ## [0.15.1] - 2026-11-29
 
 - Pin agent-cli-kit v0.9.1. A standalone checkout can locate the shared CLI contract in the pinned module and the workspace rules in a sibling hub.
@@ -541,7 +547,8 @@ workflow.
   release binaries and `make install`. A generated CLI reference (`docs/cli/`)
   and a GitHub Pages landing page.
 
-[Unreleased]: https://github.com/AngelMsger/jenkins-cli/compare/v0.15.1...HEAD
+[Unreleased]: https://github.com/AngelMsger/jenkins-cli/compare/v0.15.2...HEAD
+[0.15.2]: https://github.com/AngelMsger/jenkins-cli/compare/v0.15.1...v0.15.2
 [0.15.1]: https://github.com/AngelMsger/jenkins-cli/compare/v0.15.0...v0.15.1
 [0.15.0]: https://github.com/AngelMsger/jenkins-cli/compare/v0.14.0...v0.15.0
 [0.14.0]: https://github.com/AngelMsger/jenkins-cli/compare/v0.13.0...v0.14.0

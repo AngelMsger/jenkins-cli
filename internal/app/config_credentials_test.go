@@ -2,6 +2,7 @@ package app
 
 import (
 	"errors"
+	"github.com/angelmsger/agent-cli-kit/credstore"
 	"io"
 	"net/http"
 	"net/http/httptest"
@@ -12,7 +13,6 @@ import (
 
 	"github.com/angelmsger/jenkins-cli/internal/auth"
 	"github.com/angelmsger/jenkins-cli/internal/config"
-	"github.com/zalando/go-keyring"
 )
 
 // A stored secret is keyed by the server's host and the scheme, so every
@@ -44,7 +44,7 @@ func jenkinsIdentityStub(t *testing.T) *httptest.Server {
 // of a test that runs the real command tree.
 func isolateConfigInit(t *testing.T) string {
 	t.Helper()
-	keyring.MockInit()
+	credstore.MockInit()
 	for _, name := range []string{
 		"JENKINS_URL", "JENKINS_USER", "JENKINS_TOKEN", "JENKINS_PASSWORD",
 		"JENKINS_AUTH_SCHEME", "JENKINS_CREDENTIAL_URL", "JENKINS_CONTEXT",
